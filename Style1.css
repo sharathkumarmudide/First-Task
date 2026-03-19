@@ -1,0 +1,16 @@
+ body {
+     background-image: url("image\ 3.jpg");
+     background-position: center;
+     background-size: cover;
+ }
+
+ .one {
+     text-align: center;
+     background: rgb(144, 144, 151);
+     width: 300px;
+     padding: 100px;
+     margin: 100px;
+     border-radius: 20px;
+     box-shadow: 0 0 20px black;
+
+ }
